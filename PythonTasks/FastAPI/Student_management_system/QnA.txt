@@ -1,0 +1,66 @@
+FastAPI – GNA Questions and Answers
+
+1. What is CRUD in FastAPI?
+
+Answer: CRUD means Create, Read, Update, and Delete. We use these four operations to manage data in an application.
+
+Example: In a student application, we can add student details, view details, change details, and delete details.
+
+2. Why do we use the POST method for inserting data?
+
+Answer: We use the POST method when we want to add new data to the server.
+
+Example: If we want to add a new student's name and age, we use the POST method.
+
+3. What is the difference between PUT and PATCH?
+
+Answer: Both are used to update data, but they work differently.
+- PUT is used to update the complete data.
+- PATCH is used to update only one or a few details.
+Example: PUT changes the student's name and age. PATCH changes only the student's age.
+
+4. What is a Path Parameter?
+
+Answer: A path parameter is a value that we pass in the URL to get specific information.
+
+Example: /students/101
+
+Here, 101 is the student ID. We use it to get the details of that particular student.
+
+5. What is the Request Body in FastAPI?
+
+Answer: A request body is the data that we send to the server. We mainly use it when adding or updating information.
+
+Example: We send a student's name, age, and marks to the server.
+
+6. Why do we use Pydantic Models?
+
+Answer: We use Pydantic models to check whether the data entered by the user is correct or not. They help us validate the data type.
+
+Example: If age should be a number, Pydantic checks that the entered value is valid.
+
+7. What status code is returned for successful deletion?
+
+Answer: We usually get status code 200 or 204 when data is deleted successfully.
+- 200 means deletion is successful and a response is returned.
+- 204 means deletion is successful, but no response body is returned.
+8. How can we check whether a student exists before updating?
+
+Answer: First, we check the student ID. If the ID is available, we update the student details. If the ID is not available, we show a student not found message.
+
+Example: If student ID 101 exists, we can update that student's details.
+
+9. What happens if duplicate IDs are inserted?
+
+Answer: If we insert the same ID more than once in a Python dictionary, the new value replaces the old value. In a database, if the ID is a primary key, duplicate IDs are not allowed.
+
+Example: If ID 101 already has the name Rahul and we insert ID 101 with the name Ravi, the dictionary stores Ravi.
+
+10. How does FastAPI automatically generate Swagger UI?
+
+Answer: FastAPI automatically creates API documentation using OpenAPI. We can see and test all our API methods in Swagger UI.
+
+Example: After running the FastAPI application, open:
+
+http://127.0.0.1:8000/docs
+
