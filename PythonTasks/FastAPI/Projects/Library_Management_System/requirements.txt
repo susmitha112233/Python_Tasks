@@ -1,0 +1,13 @@
+# Library Management System (lms_mongo.py)
+fastapi
+uvicorn
+mongoengine
+pymongo
+certifi
+dnspython
+
+# Optional: only needed for the other projects (remove the # to install)
+# sqlalchemy       # student_db.py, student_mysql.py
+# pymysql          # student_mysql.py
+# cryptography     # student_mysql.py (MySQL 8 login)
+# python-jose      # student_jwt.py, todo token file (JWT)

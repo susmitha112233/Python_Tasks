@@ -1,0 +1,11 @@
+# ---- Third-party modules (install with: pip install -r requirements.txt) ----
+fastapi            # web framework: FastAPI, Depends, HTTPException
+pydantic           # request validation: BaseModel, Field (also installed with fastapi)
+uvicorn[standard]  # server used to run the app: uvicorn main:app --reload
+
+# ---- Optional: only needed to run automated tests with FastAPI's TestClient ----
+# httpx
+
+# ---- Python standard library modules used (built in, nothing to install) ----
+#contextlib   #-> asynccontextmanager (startup hook)
+ typing       #->Iterator, Optional type hints

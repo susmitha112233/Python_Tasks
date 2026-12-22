@@ -1,0 +1,16 @@
+# ---- Third-party modules (install with: pip install -r requirements.txt) ----
+fastapi            # web framework: FastAPI, Depends, HTTPException, Query, status
+pydantic           # request validation: BaseModel, Field, ConfigDict (also installed with fastapi)
+uvicorn[standard]  # server used to run the app: uvicorn main:app --reload
+sqlalchemy         # ORM / database layer: create_engine, Session, DeclarativeBase, mapped_column
+pymysql            # MySQL database driver (used with SQLAlchemy)
+# ---- Optional: only needed if you switch DATABASE_URL to MySQL ----
+ mysql-connector-python
+
+# ---- Optional: only needed to run automated tests with FastAPI's TestClient ----
+# httpx
+
+# ---- Python standard library modules used (built in, nothing to install) ----
+# datetime     -> date, datetime (hire date, attendance date, marked_at)
+ typing       #-> List, Optional type hints
+# sqlite3      -> SQLite database (used internally by SQLAlchemy, no import in main.py)
