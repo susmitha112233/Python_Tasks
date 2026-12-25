@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Students{% endblock %}
+{% block content %}
+<div class="toolbar">
+  <h1>Students</h1>
+  <input type="search" id="search" placeholder="Search by name" aria-label="Search by name">
+  <button class="btn" id="addBtn">Add student</button>
+</div>
+<p id="status" role="status"></p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Name</th><th>Email</th><th>Age</th><th>Gender</th><th>Department</th><th>Class</th><th>Languages</th><th>Actions</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</div>
+
+<!-- One modal is used for both Add and Edit -->
+<dialog id="modal">
+  <form id="form">
+    <h2 id="modalTitle">Add student</h2>
+    <label>First name <input name="first_name" required maxlength="50"></label>
+    <label>Last name <input name="last_name" required maxlength="50"></label>
+    <label class="wide">Email <input name="email" type="email" required maxlength="120"></label>
+    <label>Age <input name="age" type="number" min="15" max="80" required></label>
+    <label>Gender <select name="gender" required><option value="">Choose</option><option>Female</option><option>Male</option><option>Other</option></select></label>
+    <label>Department <input name="department" required maxlength="60" list="depts"></label>
+    <label>Class or group <input name="class_group" required maxlength="40"></label>
+    <label class="wide">Programming languages <input name="languages" maxlength="255" placeholder="Python, Java"></label>
+    <datalist id="depts"><option>Computer Science</option><option>Information Technology</option><option>Electronics</option><option>Mechanical</option><option>Civil</option></datalist>
+    <p id="error" class="wide" role="alert"></p>
+    <div class="wide actions">
+      <button type="button" class="btn ghost" id="cancelBtn">Cancel</button>
+      <button class="btn">Save student</button>
+    </div>
+  </form>
+</dialog>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/students.js') }}"></script>{% endblock %}

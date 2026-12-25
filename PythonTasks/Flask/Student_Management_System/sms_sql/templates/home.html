@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div>
+    <h1>Every student, neatly organised.</h1>
+    <p>Add new admissions, find anyone by name, and keep departments, classes and programming skills up to date.</p>
+    <a class="btn" href="{{ url_for('students') }}">View students</a>
+  </div>
+  <!-- Replace with your own photo in static/images if you like -->
+  <img src="{{ url_for('static', filename='images/campus.svg') }}" alt="Graduation cap resting on books">
+</section>
+{% endblock %}
